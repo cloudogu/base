@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 ### Changed
 - Update Makefiles to v11.5.0
+- Update ces-build-lib to 6.3.0
 
 ## [3.22.8-1] - 2026-11-18
 ### Changed
