@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 ### Changed
 - Bump Alpine to v3.25.1
+- Update Makefiles to v11.5.0
 
 ## [3.24.4-1] - 2026-11-18
 ### Changed
