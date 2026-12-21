@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bump Alpine to v3.25.1
 - Update Makefiles to v11.5.0
 - Update ces-build-lib to 6.3.0
+- Update dogu-build-lib to v5.1.1
 
 ## [3.24.4-1] - 2026-11-18
 ### Changed
